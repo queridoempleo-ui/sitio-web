@@ -777,3 +777,11 @@ section:nth-of-type(even) .boton:before{clip-path:var(--etiqueta2)}
   [data-enter="photo"].entra{animation-name:aparece}
   [data-enter="pop"].entra{animation-name:salta;animation-duration:.8s;animation-timing-function:ease-out}
 }
+/* Inicio: más colores en "Servicios diseñados con estrategia" */
+.servicios-inicio h2{color:var(--petroleo)}
+.servicios-inicio .sello-con{color:var(--vino)}
+.servicios-inicio .sello-con:before{background:var(--oro)}
+.servicios-inicio .sello-con:after{background:var(--vino);box-shadow:-.08em .13em 0 -.005em var(--vino)}
+.servicios-inicio .con-estrategia .estrategia{--bg:var(--vino);color:var(--suave)}
+.servicios-inicio .bajada{color:var(--vino)}
+.servicios-inicio .bajada b{color:var(--petroleo);font-weight:850}

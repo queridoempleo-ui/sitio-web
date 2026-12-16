@@ -144,8 +144,8 @@ pagina("index", String.raw`<!doctype html>
 <section class="servicios-inicio bloque" id="servicios">
   <div class="wrap centro">
     <h2 data-enter="side" style="--i:0">SERVICIOS DISEÑADOS <br><span class="con-estrategia"><span class="sello-con script">con</span><span class="papel vino estrategia">ESTRATEGIA</span></span></h2>
-    <p class="bajada" data-enter="up" style="--i:1">CV profesional y programa integral: todo lo que necesitás para tu búsqueda laboral.</p>
-    <a class="boton burdeos" data-enter="up" style="--i:2" href="servicios.html">Explorar servicios</a>
+    <p class="bajada" data-enter="up" style="--i:1"><b>CV profesional</b> y <b>programa integral</b>: todo lo que necesitás para tu búsqueda laboral.</p>
+    <a class="boton verde" data-enter="up" style="--i:2" href="servicios.html">Explorar servicios</a>
   </div>
 </section>
 <section class="programa bloque ola" id="ayuda"><div class="wrap">

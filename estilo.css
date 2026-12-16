@@ -792,3 +792,6 @@ section:nth-of-type(even) .boton:before{clip-path:var(--etiqueta2)}
 /* Nota del blog: lista de servicios */
 .texto-articulo .servicios-nota{margin:0 0 1.2em;padding-left:1.2em;display:grid;gap:.45em}
 .texto-articulo .servicios-nota li::marker{color:var(--naranja)}
+/* Pie con tres columnas (sin la de Políticas) */
+@media(min-width:58.01rem){.columnas{grid-template-columns:1.35fr .8fr 1.2fr}}
+@media(max-width:58rem){.pie .columnas>div:nth-child(2),.pie .columnas>div:nth-child(3){grid-column:auto;grid-row:auto}}

@@ -28,13 +28,12 @@ const pie = String.raw`<footer class="pie" id="pie">
         <p>Coach laboral para profesionales con experiencia.</p>
         <h2>CONECTÁ CONMIGO</h2><div class="redes"><a href="https://www.linkedin.com/in/solabrilorellana-reclutamiento-y-selecci%C3%B3n/" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener noreferrer"><svg class="sticker-red" viewBox="0 0 60 58" aria-hidden="true"><path class="fondo-red" d="M5 6.5 51.5 2.5 57.5 40 47 55 3.5 53.2Z"/><rect class="caja-red" x="13.5" y="12.5" width="32" height="32" rx="8.5"/><g class="glifo" transform="translate(14.6 13.4) scale(.63)"><circle cx="14.5" cy="14" r="3.25"/><path d="M11.6 19h5.8v17h-5.8zm9.1 0H26v2.4Q28.2 18 31.5 18.5 37 18.5 37 26v10h-5.6v-9q0-3.6-2.4-3.6-2.8 0-2.8 4V36h-5.5Z"/></g></svg></a><a href="https://www.instagram.com/queridoempleo/" aria-label="Instagram (@queridoempleo)" title="Instagram (@queridoempleo)" target="_blank" rel="noopener noreferrer"><svg class="sticker-red" viewBox="0 0 60 58" aria-hidden="true"><path class="fondo-red" d="M5 6.5 51.5 2.5 57.5 40 47 55 3.5 53.2Z"/><rect class="caja-red" x="13.5" y="12.5" width="32" height="32" rx="8.5"/><g class="glifo" transform="translate(17.6 16.6) scale(.5)"><path d="M17 6 32 5Q43 5 43 17V31Q43 42 32 43L16 42Q5 42 5 31V17Q5 6 17 6Z" fill="none" stroke="currentColor" stroke-width="4.9"/><circle cx="24" cy="24" r="9.1" fill="none" stroke="currentColor" stroke-width="4.5"/><circle cx="35" cy="12.9" r="2.95"/></g></svg></a><a href="https://wa.me/5491173597166" aria-label="WhatsApp (+54 9 11 7359 7166)" title="WhatsApp (+54 9 11 7359 7166)" target="_blank" rel="noopener noreferrer"><svg class="sticker-red" viewBox="0 0 60 58" aria-hidden="true"><path class="fondo-red" d="M5 6.5 51.5 2.5 57.5 40 47 55 3.5 53.2Z"/><rect class="caja-red" x="13.5" y="12.5" width="32" height="32" rx="8.5"/><g class="glifo" transform="translate(16.9 16.2) scale(.54)"><path fill="none" stroke="currentColor" stroke-width="4.8" stroke-linejoin="round" d="M8 33C1 22 8 5 24 5A18.9 18.9 0 1 1 16 41L5 44Z"/><path d="M16 14Q18 12 20 14L22.1 19Q22.7 20.2 21 22l-1 1.3q1.6 4.1 6.8 6.1l2.8-3.3q1-1 2.3-.2l4 2.3Q37.5 29 36 32q-2.4 5-9.1 2.6Q18 31.4 14.7 23 12 17 16 14Z"/></g></svg></a></div>
       </div>
-      <div><h2>MENÚ</h2><nav aria-label="Menú del pie"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav></div>
+      <div><h2>MENÚ</h2><nav aria-label="Menú del pie"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="contacto.html">Contacto</a></nav></div>
       <div><h2>SERVICIOS</h2>
         <a href="programa-integral.html">Programa integral de búsqueda laboral</a>
         <a href="cv-profesional.html">CV profesional</a>
         <a href="index.html#plantilla">Plantilla de CV gratis</a>
       </div>
-      <div><h2>POLÍTICAS</h2><a href="politicas-de-privacidad.html">Políticas de privacidad</a></div>
     </div>
     <div class="derechos"><p>© 2026 Sol Orellana. Todos los derechos reservados. Hecho <b>CON ESTRATEGIA.</b></p><a href="#arriba">Volver arriba</a></div>
   </div>
@@ -79,9 +78,9 @@ pagina("index", String.raw`<!doctype html>
 <header class="top">
     <div class="wrap barra">
       <a class="marca logo-letra" href="index.html" aria-label="Sol Orellana, inicio"><span aria-hidden="true">sol</span><svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.6 8.6 22.2 9 16.3 13.7 18.4 21 12 16.8 5.6 21 7.7 13.7 1.8 9 9.4 8.6Z"/></svg><span aria-hidden="true">orellana</span></a>
-      <nav aria-label="Menú principal" class="navegacion"><a href="index.html" aria-current="page">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
+      <nav aria-label="Menú principal" class="navegacion"><a href="index.html" aria-current="page">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="contacto.html">Contacto</a></nav>
       <details class="movil"><summary aria-label="Menú"><span></span></summary>
-        <nav aria-label="Menú principal para celular"><a href="index.html" aria-current="page">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
+        <nav aria-label="Menú principal para celular"><a href="index.html" aria-current="page">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="contacto.html">Contacto</a></nav>
       </details>
     </div>
 </header>
@@ -168,20 +167,6 @@ pagina("index", String.raw`<!doctype html>
   </div>
   <div class="centro"><a class="boton grande burdeos" data-enter="up" style="--i:2" href="https://wa.me/5491173597166" target="_blank" rel="noopener noreferrer">Inscribite ahora</a></div>
 </div></section>
-<section class="novedades bloque en-inicio">
-  <div class="wrap centro">
-    <div class="titulo-blog"><h2 data-enter="side" style="--i:0">NOVEDADES DEL MERCADO <br>Y ESTRATEGIAS PARA <br><span class="papel naranja vaivén">PROFESIONALES CON EXPERIENCIA</span></h2><img class="art globo-blog" data-enter="pop" style="--i:3" width="120" height="120" alt="" src="assets/recortes/cafe-b.svg"></div>
-    <div class="notas"><article class="tarjeta-blog" data-enter="photo" style="--i:1">
-        <a class="portada-post" href="hola-soy-sol.html" aria-label="Hola, soy Sol"><div class="foto foto-blog" data-enter="photo" style="--i:1" data-foto="blog">
-    <div class="imagen-sol"><img src="assets/fotos/sol-blazer.jpg" alt="Sol Orellana con blazer bordó y los brazos cruzados" width="900" height="1200" loading="lazy" decoding="async"></div>
-    </div></a>
-        <div class="texto-post"><h3><a href="hola-soy-sol.html">Hola, soy Sol</a></h3>
-        <p>Como reclutadora, paso los días mirando perfiles ajenos. Ya era hora de ordenar el mío…</p>
-        <p class="fecha">Por Sol Orellana</p>
-        <a class="boton chico" data-enter="up" style="--i:2" href="hola-soy-sol.html">Leer artículo</a></div>
-    </article></div>
-  </div>
-</section>
 <section class="testimonios bloque ola borde-diagonal" id="resenas"><div class="wrap centro">
   <h2 data-enter="side" style="--i:0">LO QUE DICEN QUIENES <br><span class="papel vino ligero">YA TRABAJARON CONMIGO</span></h2>
   <p class="bajada" data-enter="up" style="--i:1">Mirá cómo otras personas con experiencia mejoraron su CV y su búsqueda laboral.</p>
@@ -214,7 +199,6 @@ pagina("index", String.raw`<!doctype html>
         <label>Email<input type="email" name="email" autocomplete="email" required></label>
         <label>País<input type="text" name="pais" autocomplete="country-name" required></label>
       </fieldset>
-      <div class="consentir"><input type="checkbox" id="consentimiento" required disabled><label for="consentimiento">Acepto las <a href="politicas-de-privacidad.html">políticas de privacidad</a></label></div>
       <button type="submit" disabled class="boton">Descargar plantilla + suscribirme</button>
       <small class="pendiente">[completar]</small>
     </form>
@@ -253,9 +237,9 @@ pagina("conoceme", String.raw`<!doctype html>
 <header class="top">
     <div class="wrap barra">
       <a class="marca logo-letra" href="index.html" aria-label="Sol Orellana, inicio"><span aria-hidden="true">sol</span><svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.6 8.6 22.2 9 16.3 13.7 18.4 21 12 16.8 5.6 21 7.7 13.7 1.8 9 9.4 8.6Z"/></svg><span aria-hidden="true">orellana</span></a>
-      <nav aria-label="Menú principal" class="navegacion"><a href="index.html">Inicio</a><a href="conoceme.html" aria-current="page">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
+      <nav aria-label="Menú principal" class="navegacion"><a href="index.html">Inicio</a><a href="conoceme.html" aria-current="page">Conóceme</a><a href="servicios.html">Servicios</a><a href="contacto.html">Contacto</a></nav>
       <details class="movil"><summary aria-label="Menú"><span></span></summary>
-        <nav aria-label="Menú principal para celular"><a href="index.html">Inicio</a><a href="conoceme.html" aria-current="page">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
+        <nav aria-label="Menú principal para celular"><a href="index.html">Inicio</a><a href="conoceme.html" aria-current="page">Conóceme</a><a href="servicios.html">Servicios</a><a href="contacto.html">Contacto</a></nav>
       </details>
     </div>
 </header>
@@ -338,9 +322,9 @@ pagina("servicios", String.raw`<!doctype html>
 <header class="top">
     <div class="wrap barra">
       <a class="marca logo-letra" href="index.html" aria-label="Sol Orellana, inicio"><span aria-hidden="true">sol</span><svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.6 8.6 22.2 9 16.3 13.7 18.4 21 12 16.8 5.6 21 7.7 13.7 1.8 9 9.4 8.6Z"/></svg><span aria-hidden="true">orellana</span></a>
-      <nav aria-label="Menú principal" class="navegacion"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html" aria-current="page">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
+      <nav aria-label="Menú principal" class="navegacion"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html" aria-current="page">Servicios</a><a href="contacto.html">Contacto</a></nav>
       <details class="movil"><summary aria-label="Menú"><span></span></summary>
-        <nav aria-label="Menú principal para celular"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html" aria-current="page">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
+        <nav aria-label="Menú principal para celular"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html" aria-current="page">Servicios</a><a href="contacto.html">Contacto</a></nav>
       </details>
     </div>
 </header>
@@ -413,9 +397,9 @@ pagina("programa-integral", String.raw`<!doctype html>
 <header class="top">
     <div class="wrap barra">
       <a class="marca logo-letra" href="index.html" aria-label="Sol Orellana, inicio"><span aria-hidden="true">sol</span><svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.6 8.6 22.2 9 16.3 13.7 18.4 21 12 16.8 5.6 21 7.7 13.7 1.8 9 9.4 8.6Z"/></svg><span aria-hidden="true">orellana</span></a>
-      <nav aria-label="Menú principal" class="navegacion"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html" aria-current="location">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
+      <nav aria-label="Menú principal" class="navegacion"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html" aria-current="location">Servicios</a><a href="contacto.html">Contacto</a></nav>
       <details class="movil"><summary aria-label="Menú"><span></span></summary>
-        <nav aria-label="Menú principal para celular"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html" aria-current="location">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
+        <nav aria-label="Menú principal para celular"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html" aria-current="location">Servicios</a><a href="contacto.html">Contacto</a></nav>
       </details>
     </div>
 </header>
@@ -497,9 +481,9 @@ pagina("cv-profesional", String.raw`<!doctype html>
 <header class="top">
     <div class="wrap barra">
       <a class="marca logo-letra" href="index.html" aria-label="Sol Orellana, inicio"><span aria-hidden="true">sol</span><svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.6 8.6 22.2 9 16.3 13.7 18.4 21 12 16.8 5.6 21 7.7 13.7 1.8 9 9.4 8.6Z"/></svg><span aria-hidden="true">orellana</span></a>
-      <nav aria-label="Menú principal" class="navegacion"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html" aria-current="location">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
+      <nav aria-label="Menú principal" class="navegacion"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html" aria-current="location">Servicios</a><a href="contacto.html">Contacto</a></nav>
       <details class="movil"><summary aria-label="Menú"><span></span></summary>
-        <nav aria-label="Menú principal para celular"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html" aria-current="location">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
+        <nav aria-label="Menú principal para celular"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html" aria-current="location">Servicios</a><a href="contacto.html">Contacto</a></nav>
       </details>
     </div>
 </header>
@@ -546,121 +530,6 @@ pagina("cv-profesional", String.raw`<!doctype html>
 
 `);
 
-// blog
-pagina("blog", String.raw`<!doctype html>
-<html lang="es-AR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#972642">
-  <title>Blog de Sol Orellana · Coach laboral | CV, LinkedIn y entrevistas de trabajo</title>
-  <meta name="description" content="Novedades del mercado y estrategias para profesionales con experiencia. CV profesional, búsqueda laboral personalizada, LinkedIn y entrevistas de trabajo con tu coach laboral.">
-  <link rel="canonical" href="https://solorellana-queridoempleo.vercel.app/blog">
-  <meta property="og:url" content="https://solorellana-queridoempleo.vercel.app/blog">
-  <meta property="og:locale" content="es_AR">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Sol Orellana">
-  <meta property="og:title" content="Blog de Sol Orellana · Coach laboral | CV, LinkedIn y entrevistas de trabajo">
-  <meta property="og:description" content="Novedades del mercado y estrategias para profesionales con experiencia. CV profesional, búsqueda laboral personalizada, LinkedIn y entrevistas de trabajo con tu coach laboral.">
-  <link rel="icon" href="assets/recortes/ojo.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/courgette.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/estilo.css?v=3">
-  <script src="assets/sitio.js?v=3" defer></script>
-</head>
-<body id="arriba" class="pag-blog">
-<header class="top">
-    <div class="wrap barra">
-      <a class="marca logo-letra" href="index.html" aria-label="Sol Orellana, inicio"><span aria-hidden="true">sol</span><svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.6 8.6 22.2 9 16.3 13.7 18.4 21 12 16.8 5.6 21 7.7 13.7 1.8 9 9.4 8.6Z"/></svg><span aria-hidden="true">orellana</span></a>
-      <nav aria-label="Menú principal" class="navegacion"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html" aria-current="page">Blog</a><a href="contacto.html">Contacto</a></nav>
-      <details class="movil"><summary aria-label="Menú"><span></span></summary>
-        <nav aria-label="Menú principal para celular"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html" aria-current="page">Blog</a><a href="contacto.html">Contacto</a></nav>
-      </details>
-    </div>
-</header>
-<main id="contenido">
-<section class="novedades bloque solo-blog">
-  <div class="wrap centro">
-    <div class="titulo-blog"><h1 data-enter="side" style="--i:0">NOVEDADES DEL MERCADO <br>Y ESTRATEGIAS PARA <br><span class="papel naranja vaivén">PROFESIONALES CON EXPERIENCIA</span></h1><img class="art globo-blog" data-enter="pop" style="--i:3" width="120" height="120" alt="" src="assets/recortes/cafe-b.svg"></div>
-    <div class="notas"><article class="tarjeta-blog" data-enter="photo" style="--i:1">
-        <a class="portada-post" href="hola-soy-sol.html" aria-label="Hola, soy Sol"><div class="foto foto-blog" data-enter="photo" style="--i:1" data-foto="blog">
-    <div class="imagen-sol"><img src="assets/fotos/sol-blazer.jpg" alt="Sol Orellana con blazer bordó y los brazos cruzados" width="900" height="1200" loading="lazy" decoding="async"></div>
-    </div></a>
-        <div class="texto-post"><h3><a href="hola-soy-sol.html">Hola, soy Sol</a></h3>
-        <p>Como reclutadora, paso los días mirando perfiles ajenos. Ya era hora de ordenar el mío…</p>
-        <p class="fecha">Por Sol Orellana</p>
-        <a class="boton chico" data-enter="up" style="--i:2" href="hola-soy-sol.html">Leer artículo</a></div>
-    </article></div>
-  </div>
-</section>
-</main>
-
-`);
-
-// hola-soy-sol
-pagina("hola-soy-sol", String.raw`<!doctype html>
-<html lang="es-AR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#972642">
-  <title>Hola, soy Sol · Sol Orellana, coach laboral y reclutadora IT</title>
-  <meta name="description" content="Sol Orellana, coach laboral para profesionales con experiencia. Conocé Querido Empleo, la búsqueda laboral personalizada, el CV profesional, LinkedIn y las entrevistas de trabajo.">
-  <link rel="canonical" href="https://solorellana-queridoempleo.vercel.app/hola-soy-sol">
-  <meta property="og:url" content="https://solorellana-queridoempleo.vercel.app/hola-soy-sol">
-  <meta property="og:locale" content="es_AR">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Sol Orellana">
-  <meta property="og:title" content="Hola, soy Sol · Sol Orellana, coach laboral y reclutadora IT">
-  <meta property="og:description" content="Sol Orellana, coach laboral para profesionales con experiencia. Conocé Querido Empleo, la búsqueda laboral personalizada, el CV profesional, LinkedIn y las entrevistas de trabajo.">
-  <link rel="icon" href="assets/recortes/ojo.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/courgette.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/estilo.css?v=3">
-  <script src="assets/sitio.js?v=3" defer></script>
-</head>
-<body id="arriba" class="pag-hola-soy-sol">
-<header class="top">
-    <div class="wrap barra">
-      <a class="marca logo-letra" href="index.html" aria-label="Sol Orellana, inicio"><span aria-hidden="true">sol</span><svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.6 8.6 22.2 9 16.3 13.7 18.4 21 12 16.8 5.6 21 7.7 13.7 1.8 9 9.4 8.6Z"/></svg><span aria-hidden="true">orellana</span></a>
-      <nav aria-label="Menú principal" class="navegacion"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html" aria-current="location">Blog</a><a href="contacto.html">Contacto</a></nav>
-      <details class="movil"><summary aria-label="Menú"><span></span></summary>
-        <nav aria-label="Menú principal para celular"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html" aria-current="location">Blog</a><a href="contacto.html">Contacto</a></nav>
-      </details>
-    </div>
-</header>
-<main id="contenido">
-
-<article class="lectura bloque">
- <div class="wrap">
-  <header class="centro">
-   <h1 data-enter="side" style="--i:0"><span class="papel naranja vaivén">Hola, soy Sol</span></h1>
-   <p class="fecha" data-enter="up" style="--i:1"><time datetime="2026-12-16">16 de diciembre de 2026</time></p>
-  </header>
-  <div class="foto foto-articulo" data-enter="photo" style="--i:1" data-foto="articulo">
-    <div class="imagen-sol"><img src="assets/fotos/sol-blazer-ancha.jpg" alt="Sol Orellana con blazer bordó, sonriendo" width="1600" height="761" fetchpriority="high" decoding="async"></div>
-    </div>
-  <div class="texto-articulo">
-    <p data-enter="up">Como reclutadora, paso los días mirando perfiles ajenos. Ya era hora de ordenar el mío.</p>
-    <p data-enter="up">Trabajo en Recursos Humanos hace más de tres años. Hoy soy reclutadora IT: leo CV y entrevisto personas todos los días. Además, con Querido Empleo acompaño a profesionales con experiencia que buscan trabajo. Lo que aprendo cuando elijo candidatos lo uso para ayudarte a que te elijan a vos.</p>
-    <p data-enter="up">Me cruzo seguido con perfiles con mucha experiencia que no logran mostrar lo que valen. Por eso hago esto: para que descubras tu valor, sepas contarlo y encuentres un trabajo donde te sientas en tu lugar.</p>
-    <p data-enter="up">En esta web vas a encontrar mis dos servicios:</p>
-    <ul class="servicios-nota" data-enter="up">
-      <li><a href="programa-integral.html"><strong>Programa integral</strong></a>: trabajamos juntos tu búsqueda de principio a fin.</li>
-      <li><a href="cv-profesional.html"><strong>CV profesional</strong></a>: si lo que necesitás es solo un CV nuevo.</li>
-    </ul>
-    <p data-enter="up">En el <a href="blog.html">blog</a> comparto novedades del mercado y estrategias para buscar trabajo.</p>
-    <p data-enter="up">Un dato: si me seguís en <a href="https://www.linkedin.com/in/solabrilorellana-reclutamiento-y-selecci%C3%B3n/" target="_blank" rel="noopener noreferrer">LinkedIn</a>, ya sabés que Homero Simpson es parte de mi equipo de contenido.</p>
-    <p data-enter="up">Gracias por leer hasta acá. Recorré la web y, si hay un tema que te gustaría que trate en el blog, <a href="contacto.html">escribime</a>.</p>
-    <p data-enter="up">Te leo.</p>
-    <p class="script" data-enter="up">Sol</p>
-  </div>
- </div>
-</article>
-</main>
-
-`);
-
 // contacto
 pagina("contacto", String.raw`<!doctype html>
 <html lang="es-AR">
@@ -687,9 +556,9 @@ pagina("contacto", String.raw`<!doctype html>
 <header class="top">
     <div class="wrap barra">
       <a class="marca logo-letra" href="index.html" aria-label="Sol Orellana, inicio"><span aria-hidden="true">sol</span><svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.6 8.6 22.2 9 16.3 13.7 18.4 21 12 16.8 5.6 21 7.7 13.7 1.8 9 9.4 8.6Z"/></svg><span aria-hidden="true">orellana</span></a>
-      <nav aria-label="Menú principal" class="navegacion"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html" aria-current="page">Contacto</a></nav>
+      <nav aria-label="Menú principal" class="navegacion"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="contacto.html" aria-current="page">Contacto</a></nav>
       <details class="movil"><summary aria-label="Menú"><span></span></summary>
-        <nav aria-label="Menú principal para celular"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html" aria-current="page">Contacto</a></nav>
+        <nav aria-label="Menú principal para celular"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="contacto.html" aria-current="page">Contacto</a></nav>
       </details>
     </div>
 </header>
@@ -709,49 +578,6 @@ pagina("contacto", String.raw`<!doctype html>
     <a class="boton verde" data-enter="up" style="--i:3" href="https://www.linkedin.com/in/solabrilorellana-reclutamiento-y-selecci%C3%B3n/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="social" viewBox="0 0 24 24" fill="currentColor"><circle cx="5.4" cy="5" r="2.1"/><path d="M3.4 9h4v12h-4zM10 9h3.8v1.7Q15 8.6 17.7 8.6Q22 8.6 22 14v7h-4v-6.8q0-2.3-1.9-2.3-2.2 0-2.2 2.5V21H10Z"/></svg>LinkedIn</a>
     <a class="boton burdeos" data-enter="up" style="--i:4" href="https://www.instagram.com/queridoempleo/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="social" viewBox="0 0 24 24" fill="currentColor"><g fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.5"/></g><circle cx="18" cy="6.2" r="1.3"/></svg>Instagram (@queridoempleo)</a>
   </div>
-</div></section>
-</main>
-
-`);
-
-// politicas-de-privacidad
-pagina("politicas-de-privacidad", String.raw`<!doctype html>
-<html lang="es-AR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#972642">
-  <title>Políticas de privacidad · Sol Orellana</title>
-  <meta name="description" content="Políticas de privacidad de Sol Orellana.">
-  <link rel="canonical" href="https://solorellana-queridoempleo.vercel.app/politicas-de-privacidad">
-  <meta property="og:url" content="https://solorellana-queridoempleo.vercel.app/politicas-de-privacidad">
-  <meta name="robots" content="noindex,follow">
-  <meta property="og:locale" content="es_AR">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Sol Orellana">
-  <meta property="og:title" content="Políticas de privacidad · Sol Orellana">
-  <meta property="og:description" content="Políticas de privacidad de Sol Orellana.">
-  <link rel="icon" href="assets/recortes/ojo.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/courgette.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/estilo.css?v=3">
-  <script src="assets/sitio.js?v=3" defer></script>
-</head>
-<body id="arriba" class="pag-politicas-de-privacidad">
-<header class="top">
-    <div class="wrap barra">
-      <a class="marca logo-letra" href="index.html" aria-label="Sol Orellana, inicio"><span aria-hidden="true">sol</span><svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.6 8.6 22.2 9 16.3 13.7 18.4 21 12 16.8 5.6 21 7.7 13.7 1.8 9 9.4 8.6Z"/></svg><span aria-hidden="true">orellana</span></a>
-      <nav aria-label="Menú principal" class="navegacion"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
-      <details class="movil"><summary aria-label="Menú"><span></span></summary>
-        <nav aria-label="Menú principal para celular"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
-      </details>
-    </div>
-</header>
-<main id="contenido">
-
-<section class="politicas bloque"><div class="wrap centro">
-  <h1 data-enter="side" style="--i:0"><span class="papel vino vaivén">Políticas de privacidad</span></h1>
-  <p class="bajada">[completar]</p>
 </div></section>
 </main>
 
@@ -858,11 +684,9 @@ Sitemap: https://solorellana-queridoempleo.vercel.app/sitemap.xml
 publicar("sitemap.xml", String.raw`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://solorellana-queridoempleo.vercel.app/</loc></url>
-  <url><loc>https://solorellana-queridoempleo.vercel.app/blog</loc></url>
   <url><loc>https://solorellana-queridoempleo.vercel.app/conoceme</loc></url>
   <url><loc>https://solorellana-queridoempleo.vercel.app/contacto</loc></url>
   <url><loc>https://solorellana-queridoempleo.vercel.app/cv-profesional</loc></url>
-  <url><loc>https://solorellana-queridoempleo.vercel.app/hola-soy-sol</loc></url>
   <url><loc>https://solorellana-queridoempleo.vercel.app/programa-integral</loc></url>
   <url><loc>https://solorellana-queridoempleo.vercel.app/servicios</loc></url>
 </urlset>

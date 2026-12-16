@@ -768,15 +768,15 @@ section:nth-of-type(even) .boton:before{clip-path:var(--etiqueta2)}
 /* Inicio: fondo rosa con formas grandes y claras en "Servicios diseñados" */
 .servicios-inicio{background:var(--rosa) url(ilustraciones/fondo-astillas.svg) center / cover no-repeat}
 .servicios-inicio .sello-con:before{background:var(--suave)}
-/* Animación al bajar por la página, como en la web de Pao: cada bloque entra deslizándose desde un costado con un fundido lento */
-@keyframes aparece{from{opacity:0;transform:scale(.965)}}
-@media (prefers-reduced-motion:no-preference){
-  .entra{animation-duration:1.15s;animation-timing-function:cubic-bezier(.2,.65,.25,1);animation-delay:calc(.07s * var(--i,0))}
-  :is([data-enter="side"],[data-enter="up"]).entra{--x:-14vw;--y:0px}
-  section:nth-of-type(even) :is([data-enter="side"],[data-enter="up"]).entra{--x:14vw}
-  [data-enter="photo"].entra{animation-name:aparece}
-  [data-enter="pop"].entra{animation-name:salta;animation-duration:.8s;animation-timing-function:ease-out}
-}
+/* Movimiento al bajar por la página: igual al de la web de referencia (secciones enteras, 1,25 s, ease) */
+.pao-oculto{visibility:hidden}
+.pao-anima{animation-duration:1.25s;animation-timing-function:ease}
+.pao-izquierda{animation-name:pao-izquierda}
+.pao-abajo{animation-name:pao-abajo}
+.pao-derecha{animation-name:pao-derecha}
+@keyframes pao-izquierda{0%{opacity:0;transform:translate3d(-100%,0,0)}to{opacity:1;transform:none}}
+@keyframes pao-abajo{0%{opacity:0;transform:translate3d(0,100%,0)}to{opacity:1;transform:none}}
+@keyframes pao-derecha{0%{opacity:0;transform:translate3d(100%,0,0)}to{opacity:1;transform:none}}
 /* Inicio: más colores en "Servicios diseñados con estrategia" */
 .servicios-inicio h2{color:var(--petroleo)}
 .servicios-inicio .sello-con{color:var(--vino)}

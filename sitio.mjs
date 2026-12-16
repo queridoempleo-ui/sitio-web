@@ -824,51 +824,26 @@ publicar("assets/sitio.js", String.raw`(() => {
   // La guía deja la plantilla y el proveedor de correo pendientes de confirmación.
   document.querySelector('#suscripcion')?.addEventListener('submit', e => e.preventDefault());
 
-  // Las animaciones se añaden a contenido que ya es visible, nunca se oculta por defecto.
+  // Movimiento igual al de la web de referencia (Paola Marte): cada sección entra entera,
+  // con su fondo, apenas asoma en pantalla. Alterna izquierda, abajo, derecha y abajo,
+  // dura 1,25 s con curva "ease", sin demoras ni movimientos por elemento.
   if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const format = new Intl.NumberFormat('es-AR');
-  function counter(node) {
-    const field = node.querySelector('.numeros strong');
-    if (!field) return;
-    const label = field.firstChild;
-    const final = label.nodeValue;
-    const match = final.match(/^(\+?[\d.]+)(.*)$/);
-    if (!match) return;
-    const total = Number(match[1].replace(/[+.]/g, ''));
-    if (!(total > 0)) return;
-    const prefix = final.startsWith('+') ? '+' : '';
-    const start = performance.now() + (Number(node.style.getPropertyValue('--i')) || 0) * 85;
-    const duration = total > 10 ? 1050 : 700;
-    function update(time) {
-      const progress = Math.min(1, Math.max(0, (time - start) / duration));
-      if (progress === 1 || reduced.matches || document.hidden) {
-        label.nodeValue = final;
-        return;
-      }
-      const value = Math.max(1, Math.floor(total * (1 - Math.pow(1 - progress, 3))));
-      label.nodeValue = prefix + format.format(value) + match[2];
-      requestAnimationFrame(update);
-    }
-    requestAnimationFrame(update);
-  }
-  const reveal = new IntersectionObserver(items => {
+  const giros = ['pao-izquierda', 'pao-abajo', 'pao-derecha', 'pao-abajo'];
+  const secciones = all('main > section');
+  const mostrar = new IntersectionObserver(items => {
     for (const item of items) {
       if (!item.isIntersecting) continue;
       const node = item.target;
-      reveal.unobserve(node);
-      if (item.boundingClientRect.top < 0 || reduced.matches) continue;
-      if (node.parentElement.classList.contains('numeros')) counter(node);
-      node.classList.add('entra');
-      function finish(event) {
-        if (event.target !== node || event.pseudoElement) return;
-        node.classList.remove('entra');
-        node.removeEventListener('animationend', finish);
-      }
-      node.addEventListener('animationend', finish);
+      mostrar.unobserve(node);
+      node.classList.remove('pao-oculto');
+      node.classList.add('pao-anima', node.dataset.giro);
     }
-  }, {rootMargin:'0px 0px 4% 0px',threshold:0});
-  all('[data-enter]').forEach(element => reveal.observe(element));
+  }, {rootMargin:'0px', threshold:0});
+  secciones.forEach((element, index) => {
+    element.dataset.giro = giros[index % giros.length];
+    element.classList.add('pao-oculto');
+    mostrar.observe(element);
+  });
 })();
 `);
 

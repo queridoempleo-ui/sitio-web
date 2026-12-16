@@ -635,17 +635,23 @@ pagina("hola-soy-sol", String.raw`<!doctype html>
  <div class="wrap">
   <header class="centro">
    <h1 data-enter="side" style="--i:0"><span class="papel naranja vaivén">Hola, soy Sol</span></h1>
-   <p class="fecha" data-enter="up" style="--i:1">Por Sol Orellana</p>
+   <p class="fecha" data-enter="up" style="--i:1"><time datetime="2026-12-16">16 de diciembre de 2026</time></p>
   </header>
   <div class="foto foto-articulo" data-enter="photo" style="--i:1" data-foto="articulo">
     <div class="imagen-sol"><img src="assets/fotos/sol-blazer-ancha.jpg" alt="Sol Orellana con blazer bordó, sonriendo" width="1600" height="761" fetchpriority="high" decoding="async"></div>
     </div>
   <div class="texto-articulo">
     <p data-enter="up">Como reclutadora, paso los días mirando perfiles ajenos. Ya era hora de ordenar el mío.</p>
-    <p data-enter="up">Soy Sol Orellana y trabajo en Recursos Humanos hace más de tres años. Hoy soy reclutadora IT: leo CV y entrevisto candidatos. Y con Querido Empleo asesoro a profesionales con experiencia en su búsqueda laboral. Lo que aprendo eligiendo candidatos lo uso para ayudarte a que te elijan.</p>
-    <p data-enter="up">Todos los días me cruzo con personas con mucha experiencia que no logran mostrar lo que valen. Por eso hago esto: para acompañarte a descubrir tu valor y a comunicarlo, y que encuentres un trabajo en el que te sientas en tu lugar.</p>
-    <p data-enter="up">En esta web vas a encontrar mis dos servicios. Si querés trabajar conmigo tu búsqueda laboral de principio a fin, está el <a href="programa-integral.html">programa integral</a>. Si lo que necesitás es solo un CV nuevo, está el servicio de <a href="cv-profesional.html">CV profesional</a>. Y en el <a href="blog.html">blog</a> comparto novedades del mercado y estrategias para tu búsqueda.</p>
-    <p data-enter="up">Un dato: si me seguís en <a href="https://www.linkedin.com/in/solabrilorellana-reclutamiento-y-selecci%C3%B3n/" target="_blank" rel="noopener noreferrer">LinkedIn</a>, ya sabés que Homero Simpson es parte de mi equipo de contenido. Gracias por leer hasta acá. Recorré la web y, si hay un tema que te gustaría que trate en el blog, <a href="contacto.html">escribime</a>.</p>
+    <p data-enter="up">Trabajo en Recursos Humanos hace más de tres años. Hoy soy reclutadora IT: leo CV y entrevisto personas todos los días. Además, con Querido Empleo acompaño a profesionales con experiencia que buscan trabajo. Lo que aprendo cuando elijo candidatos lo uso para ayudarte a que te elijan a vos.</p>
+    <p data-enter="up">Me cruzo seguido con perfiles con mucha experiencia que no logran mostrar lo que valen. Por eso hago esto: para que descubras tu valor, sepas contarlo y encuentres un trabajo donde te sientas en tu lugar.</p>
+    <p data-enter="up">En esta web vas a encontrar mis dos servicios:</p>
+    <ul class="servicios-nota" data-enter="up">
+      <li><a href="programa-integral.html"><strong>Programa integral</strong></a>: trabajamos juntos tu búsqueda de principio a fin.</li>
+      <li><a href="cv-profesional.html"><strong>CV profesional</strong></a>: si lo que necesitás es solo un CV nuevo.</li>
+    </ul>
+    <p data-enter="up">En el <a href="blog.html">blog</a> comparto novedades del mercado y estrategias para buscar trabajo.</p>
+    <p data-enter="up">Un dato: si me seguís en <a href="https://www.linkedin.com/in/solabrilorellana-reclutamiento-y-selecci%C3%B3n/" target="_blank" rel="noopener noreferrer">LinkedIn</a>, ya sabés que Homero Simpson es parte de mi equipo de contenido.</p>
+    <p data-enter="up">Gracias por leer hasta acá. Recorré la web y, si hay un tema que te gustaría que trate en el blog, <a href="contacto.html">escribime</a>.</p>
     <p data-enter="up">Te leo.</p>
     <p class="script" data-enter="up">Sol</p>
   </div>

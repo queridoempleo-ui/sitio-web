@@ -789,3 +789,6 @@ section:nth-of-type(even) .boton:before{clip-path:var(--etiqueta2)}
 .imagen-sol img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
 .foto-blog .imagen-sol img,.foto-articulo .imagen-sol img{object-position:50% 28%}
 .foto-articulo .imagen-sol img{object-position:50% 30%}
+/* Nota del blog: lista de servicios */
+.texto-articulo .servicios-nota{margin:0 0 1.2em;padding-left:1.2em;display:grid;gap:.45em}
+.texto-articulo .servicios-nota li::marker{color:var(--naranja)}

@@ -17,7 +17,7 @@ for (const [ruta, svg] of Object.entries(ilustraciones)) publicar("assets/" + ru
 for (const [nombre, archivo] of Object.entries(fuentes)) publicar("assets/fonts/" + nombre, archivo);
 copyFileSync("estilo.css", "dist/assets/estilo.css");
 mkdirSync("dist/assets/fotos", { recursive: true });
-for (const foto of ["sol-portada.jpg", "sol-bio.jpg"]) copyFileSync("assets/fotos/" + foto, "dist/assets/fotos/" + foto);
+for (const foto of ["sol-portada.jpg", "sol-bio.jpg", "sol-blazer.jpg", "sol-blazer-ancha.jpg"]) copyFileSync("assets/fotos/" + foto, "dist/assets/fotos/" + foto);
 
 // Pie común
 const pie = String.raw`<footer class="pie" id="pie">
@@ -173,8 +173,7 @@ pagina("index", String.raw`<!doctype html>
     <div class="titulo-blog"><h2 data-enter="side" style="--i:0">NOVEDADES DEL MERCADO <br>Y ESTRATEGIAS PARA <br><span class="papel naranja vaivén">PROFESIONALES CON EXPERIENCIA</span></h2><img class="art globo-blog" data-enter="pop" style="--i:3" width="120" height="120" alt="" src="assets/recortes/cafe-b.svg"></div>
     <div class="notas"><article class="tarjeta-blog" data-enter="photo" style="--i:1">
         <a class="portada-post" href="hola-soy-sol.html" aria-label="Hola, soy Sol"><div class="foto foto-blog" data-enter="photo" style="--i:1" data-foto="blog">
-    <div class="imagen-sol"><div class="muestra-foto"><svg class="camara" viewBox="0 0 90 72" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <path d="M13 16h14l5-9h25l6 9h13c6 0 9 3 9 9v31q0 9-9 9H14q-9 0-9-9V25q0-9 8-9Z"/><circle cx="45" cy="39" r="16"/><path d="M36 38q1-6 7-7m26-6h5M14 10h6"/></svg><span>Foto de Sol</span></div></div>
+    <div class="imagen-sol"><img src="assets/fotos/sol-blazer.jpg" alt="Sol Orellana con blazer bordó y los brazos cruzados" width="900" height="1200" loading="lazy" decoding="async"></div>
     </div></a>
         <div class="texto-post"><h3><a href="hola-soy-sol.html">Hola, soy Sol</a></h3>
         <p>Como reclutadora, paso los días mirando perfiles ajenos. Ya era hora de ordenar el mío…</p>
@@ -276,8 +275,7 @@ pagina("conoceme", String.raw`<!doctype html>
 <section class="bio bio-pagina bloque">
   <div class="wrap duo">
     <div class="retrato"><div class="foto " data-enter="photo" style="--i:1" data-foto="conoceme">
-    <div class="imagen-sol"><div class="muestra-foto"><svg class="camara" viewBox="0 0 90 72" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <path d="M13 16h14l5-9h25l6 9h13c6 0 9 3 9 9v31q0 9-9 9H14q-9 0-9-9V25q0-9 8-9Z"/><circle cx="45" cy="39" r="16"/><path d="M36 38q1-6 7-7m26-6h5M14 10h6"/></svg><span>Foto de Sol</span></div></div>
+    <div class="imagen-sol"><img src="assets/fotos/sol-portada.jpg" alt="Sol Orellana sonriendo con camisa a rayas" width="895" height="1120" loading="lazy" decoding="async"></div>
     </div></div>
     <div class="bio-texto">
       <h2 class="script" data-enter="side" style="--i:0">Soy Sol Orellana,</h2>
@@ -446,8 +444,7 @@ pagina("programa-integral", String.raw`<!doctype html>
   <ul class="lista"><li data-enter="up" style="--i:0"><img class="art punto" width="120" height="120" alt="" src="assets/recortes/estrella-b.svg"><span>Definir con claridad qué puesto buscás y por qué.</span></li><li data-enter="up" style="--i:1"><img class="art punto" width="120" height="120" alt="" src="assets/recortes/estrella-b.svg"><span>Entender qué piden las empresas para ese rol.</span></li><li data-enter="up" style="--i:2"><img class="art punto" width="120" height="120" alt="" src="assets/recortes/estrella-b.svg"><span>Tener un CV que hable el idioma del mercado.</span></li><li data-enter="up" style="--i:3"><img class="art punto" width="120" height="120" alt="" src="assets/recortes/estrella-b.svg"><span>Usar LinkedIn para que los reclutadores te encuentren.</span></li><li data-enter="up" style="--i:4"><img class="art punto" width="120" height="120" alt="" src="assets/recortes/estrella-b.svg"><span>Contar tu trayectoria con seguridad en cada entrevista.</span></li></ul>
 </div></section>
 <section class="bio coach bloque"><div class="wrap duo"><div class="retrato"><div class="foto " data-enter="photo" style="--i:1" data-foto="coach">
-    <div class="imagen-sol"><div class="muestra-foto"><svg class="camara" viewBox="0 0 90 72" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <path d="M13 16h14l5-9h25l6 9h13c6 0 9 3 9 9v31q0 9-9 9H14q-9 0-9-9V25q0-9 8-9Z"/><circle cx="45" cy="39" r="16"/><path d="M36 38q1-6 7-7m26-6h5M14 10h6"/></svg><span>Foto de Sol</span></div></div>
+    <div class="imagen-sol"><img src="assets/fotos/sol-bio.jpg" alt="Sol Orellana con camisa naranja, apoyada en una mesa" width="895" height="1120" loading="lazy" decoding="async"></div>
     </div></div>
       <div class="bio-texto">
         <h2 data-enter="side" style="--i:0"><span class="papel naranja vaivén">TU COACH LABORAL</span></h2>
@@ -587,8 +584,7 @@ pagina("blog", String.raw`<!doctype html>
     <div class="titulo-blog"><h1 data-enter="side" style="--i:0">NOVEDADES DEL MERCADO <br>Y ESTRATEGIAS PARA <br><span class="papel naranja vaivén">PROFESIONALES CON EXPERIENCIA</span></h1><img class="art globo-blog" data-enter="pop" style="--i:3" width="120" height="120" alt="" src="assets/recortes/cafe-b.svg"></div>
     <div class="notas"><article class="tarjeta-blog" data-enter="photo" style="--i:1">
         <a class="portada-post" href="hola-soy-sol.html" aria-label="Hola, soy Sol"><div class="foto foto-blog" data-enter="photo" style="--i:1" data-foto="blog">
-    <div class="imagen-sol"><div class="muestra-foto"><svg class="camara" viewBox="0 0 90 72" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <path d="M13 16h14l5-9h25l6 9h13c6 0 9 3 9 9v31q0 9-9 9H14q-9 0-9-9V25q0-9 8-9Z"/><circle cx="45" cy="39" r="16"/><path d="M36 38q1-6 7-7m26-6h5M14 10h6"/></svg><span>Foto de Sol</span></div></div>
+    <div class="imagen-sol"><img src="assets/fotos/sol-blazer.jpg" alt="Sol Orellana con blazer bordó y los brazos cruzados" width="900" height="1200" loading="lazy" decoding="async"></div>
     </div></a>
         <div class="texto-post"><h3><a href="hola-soy-sol.html">Hola, soy Sol</a></h3>
         <p>Como reclutadora, paso los días mirando perfiles ajenos. Ya era hora de ordenar el mío…</p>
@@ -642,8 +638,7 @@ pagina("hola-soy-sol", String.raw`<!doctype html>
    <p class="fecha" data-enter="up" style="--i:1">Por Sol Orellana</p>
   </header>
   <div class="foto foto-articulo" data-enter="photo" style="--i:1" data-foto="articulo">
-    <div class="imagen-sol"><div class="muestra-foto"><svg class="camara" viewBox="0 0 90 72" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <path d="M13 16h14l5-9h25l6 9h13c6 0 9 3 9 9v31q0 9-9 9H14q-9 0-9-9V25q0-9 8-9Z"/><circle cx="45" cy="39" r="16"/><path d="M36 38q1-6 7-7m26-6h5M14 10h6"/></svg><span>Foto de Sol</span></div></div>
+    <div class="imagen-sol"><img src="assets/fotos/sol-blazer-ancha.jpg" alt="Sol Orellana con blazer bordó, sonriendo" width="1600" height="761" fetchpriority="high" decoding="async"></div>
     </div>
   <div class="texto-articulo">
     <p data-enter="up">Como reclutadora, paso los días mirando perfiles ajenos. Ya era hora de ordenar el mío.</p>

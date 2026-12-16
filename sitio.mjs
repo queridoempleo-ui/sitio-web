@@ -16,6 +16,7 @@ function publicar(ruta, contenido) {
 for (const [ruta, svg] of Object.entries(ilustraciones)) publicar("assets/" + ruta, svg);
 for (const [nombre, archivo] of Object.entries(fuentes)) publicar("assets/fonts/" + nombre, archivo);
 copyFileSync("estilo.css", "dist/assets/estilo.css");
+copyFileSync("assets/logo-so-blanco.png", "dist/assets/logo-so-blanco.png");
 
 // Pie común
 const pie = String.raw`<footer class="pie" id="pie">
@@ -24,12 +25,7 @@ const pie = String.raw`<footer class="pie" id="pie">
       <div class="presentacion-pie">
         <a class="nombre" href="index.html" aria-label="Sol Orellana"><span class="firma firma-a"><span>Sol</span> <span>Orellana</span></span></a>
         <p>Coach laboral para profesionales con experiencia.</p>
-        <h2>CONECTÁ CONMIGO</h2><div class="redes"><a href="https://www.linkedin.com/in/solabrilorellana-reclutamiento-y-selecci%C3%B3n/" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener noreferrer"><svg class="social" viewBox="0 0 48 48" aria-hidden="true">
-<path fill="none" stroke="currentColor" stroke-width="4.6" d="M11 5.5 36 5Q42 5 42.5 11.5L43 36Q43 43 36 43L12 42.5Q5 42.5 5 36L5.5 12Q5.5 5.5 11 5.5Z"/>
-<circle class="tinta" cx="14.5" cy="14" r="3.25"/>
-<path class="tinta" d="M11.6 19h5.8v17h-5.8zm9.1 0H26v2.4Q28.2 18 31.5 18.5 37 18.5 37 26v10h-5.6v-9q0-3.6-2.4-3.6-2.8 0-2.8 4V36h-5.5Z"/></svg></a><a href="https://www.instagram.com/queridoempleo/" aria-label="Instagram (@queridoempleo)" title="Instagram (@queridoempleo)" target="_blank" rel="noopener noreferrer"><svg class="social" viewBox="0 0 48 48" aria-hidden="true"><path d="M17 6 32 5Q43 5 43 17V31Q43 42 32 43L16 42Q5 42 5 31V17Q5 6 17 6Z" fill="none" stroke="currentColor" stroke-width="4.9"/>
-<circle cx="24" cy="24" r="9.1" fill="none" stroke="var(--detalle)" stroke-width="4.5"/><circle cx="35" cy="12.9" r="2.95" class="tinta"/></svg></a><a href="https://wa.me/5491173597166" aria-label="WhatsApp (+54 9 11 7359 7166)" title="WhatsApp (+54 9 11 7359 7166)" target="_blank" rel="noopener noreferrer"><svg class="social" viewBox="0 0 48 48" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="4.8" stroke-linejoin="round" d="M8 33C1 22 8 5 24 5A18.9 18.9 0 1 1 16 41L5 44Z"/>
-<path class="tinta" d="M16 14Q18 12 20 14L22.1 19Q22.7 20.2 21 22l-1 1.3q1.6 4.1 6.8 6.1l2.8-3.3q1-1 2.3-.2l4 2.3Q37.5 29 36 32q-2.4 5-9.1 2.6Q18 31.4 14.7 23 12 17 16 14Z"/></svg></a></div>
+        <h2>CONECTÁ CONMIGO</h2><div class="redes"><a href="https://www.linkedin.com/in/solabrilorellana-reclutamiento-y-selecci%C3%B3n/" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener noreferrer"><svg class="sticker-red" viewBox="0 0 60 58" aria-hidden="true"><path class="fondo-red" d="M5 6.5 51.5 2.5 57.5 40 47 55 3.5 53.2Z"/><rect class="caja-red" x="13.5" y="12.5" width="32" height="32" rx="8.5"/><g class="glifo" transform="translate(14.6 13.4) scale(.63)"><circle cx="14.5" cy="14" r="3.25"/><path d="M11.6 19h5.8v17h-5.8zm9.1 0H26v2.4Q28.2 18 31.5 18.5 37 18.5 37 26v10h-5.6v-9q0-3.6-2.4-3.6-2.8 0-2.8 4V36h-5.5Z"/></g></svg></a><a href="https://www.instagram.com/queridoempleo/" aria-label="Instagram (@queridoempleo)" title="Instagram (@queridoempleo)" target="_blank" rel="noopener noreferrer"><svg class="sticker-red" viewBox="0 0 60 58" aria-hidden="true"><path class="fondo-red" d="M5 6.5 51.5 2.5 57.5 40 47 55 3.5 53.2Z"/><rect class="caja-red" x="13.5" y="12.5" width="32" height="32" rx="8.5"/><g class="glifo" transform="translate(17.6 16.6) scale(.5)"><path d="M17 6 32 5Q43 5 43 17V31Q43 42 32 43L16 42Q5 42 5 31V17Q5 6 17 6Z" fill="none" stroke="currentColor" stroke-width="4.9"/><circle cx="24" cy="24" r="9.1" fill="none" stroke="currentColor" stroke-width="4.5"/><circle cx="35" cy="12.9" r="2.95"/></g></svg></a><a href="https://wa.me/5491173597166" aria-label="WhatsApp (+54 9 11 7359 7166)" title="WhatsApp (+54 9 11 7359 7166)" target="_blank" rel="noopener noreferrer"><svg class="sticker-red" viewBox="0 0 60 58" aria-hidden="true"><path class="fondo-red" d="M5 6.5 51.5 2.5 57.5 40 47 55 3.5 53.2Z"/><rect class="caja-red" x="13.5" y="12.5" width="32" height="32" rx="8.5"/><g class="glifo" transform="translate(16.9 16.2) scale(.54)"><path fill="none" stroke="currentColor" stroke-width="4.8" stroke-linejoin="round" d="M8 33C1 22 8 5 24 5A18.9 18.9 0 1 1 16 41L5 44Z"/><path d="M16 14Q18 12 20 14L22.1 19Q22.7 20.2 21 22l-1 1.3q1.6 4.1 6.8 6.1l2.8-3.3q1-1 2.3-.2l4 2.3Q37.5 29 36 32q-2.4 5-9.1 2.6Q18 31.4 14.7 23 12 17 16 14Z"/></g></svg></a></div>
       </div>
       <div><h2>MENÚ</h2><nav aria-label="Menú del pie"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav></div>
       <div><h2>SERVICIOS</h2>
@@ -121,12 +117,16 @@ pagina("index", String.raw`<!doctype html>
     </div>
   </div>
 </section>
-<section class="bio bloque ola rayas" id="sol">
+<section class="bio bloque ola borde-recto rayas" id="sol">
   <div class="wrap duo">
     <div class="retrato"><div class="foto " data-enter="photo" style="--i:1" data-foto="sobre-mi">
     <div class="imagen-sol"><div class="muestra-foto"><svg class="camara" viewBox="0 0 90 72" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <path d="M13 16h14l5-9h25l6 9h13c6 0 9 3 9 9v31q0 9-9 9H14q-9 0-9-9V25q0-9 8-9Z"/><circle cx="45" cy="39" r="16"/><path d="M36 38q1-6 7-7m26-6h5M14 10h6"/></svg><span>Foto de Sol</span></div></div>
-    </div></div>
+    </div>
+    <span class="sello-logo" data-enter="pop" style="--i:3"><img width="600" height="600" alt="" src="assets/logo-so-blanco.png"></span>
+    <img class="art estrella-bio" data-enter="pop" style="--i:4" width="120" height="120" alt="" src="assets/recortes/estrella-naranja.svg">
+    <img class="art brillo-bio" data-enter="pop" style="--i:5" width="120" height="120" alt="" src="assets/recortes/brillo.svg">
+    </div>
     <div class="bio-texto">
       <h2 class="script" data-enter="side" style="--i:0">Sol Orellana</h2>
       <h3 data-enter="up" style="--i:1">COACH LABORAL PARA PROFESIONALES CON EXPERIENCIA</h3>
@@ -134,18 +134,18 @@ pagina("index", String.raw`<!doctype html>
     </div>
   </div>
 </section>
-<section class="cifras" id="experiencia"><div class="wrap centro numeros"><div data-enter="photo" style="--i:0"><img class="art " data-enter="pop" style="--i:0" width="120" height="120" alt="" src="assets/recortes/telefono.svg"><strong>+20.000</strong><p>seguidores en LinkedIn</p></div><div data-enter="photo" style="--i:1"><img class="art " data-enter="pop" style="--i:1" width="120" height="120" alt="" src="assets/recortes/charla.svg"><strong>+150</strong><p>entrevistas en búsquedas IT</p></div><div data-enter="photo" style="--i:2"><img class="art " data-enter="pop" style="--i:2" width="120" height="120" alt="" src="assets/recortes/calendario.svg"><strong>+3 años</strong><p>en Recursos Humanos</p></div><div data-enter="photo" style="--i:3"><img class="art " data-enter="pop" style="--i:3" width="120" height="120" alt="" src="assets/recortes/anteojos.svg"><strong>2 miradas<span>:</span></strong><p>reclutadora y coach laboral</p></div></div></section>
-<section class="franja bloque ola"><div class="wrap centro">
+<section class="cifras" id="experiencia"><div class="wrap centro numeros"><div data-enter="photo" style="--i:0"><img class="art " data-enter="pop" style="--i:0" width="120" height="120" alt="" src="assets/recortes/telefono.svg"><strong>+20.000</strong><p>seguidores en LinkedIn</p></div><div data-enter="photo" style="--i:1"><img class="art " data-enter="pop" style="--i:1" width="120" height="120" alt="" src="assets/recortes/charla.svg"><strong>+300</strong><p>entrevistas en búsquedas IT</p></div><div data-enter="photo" style="--i:2"><img class="art " data-enter="pop" style="--i:2" width="120" height="120" alt="" src="assets/recortes/calendario.svg"><strong>+3 años</strong><p>en Recursos Humanos</p></div><div data-enter="photo" style="--i:3"><img class="art " data-enter="pop" style="--i:3" width="120" height="120" alt="" src="assets/recortes/anteojos.svg"><strong>2 miradas<span>:</span></strong><p>reclutadora y coach laboral</p></div></div></section>
+<section class="franja bloque ola borde-rasgado"><div class="wrap centro">
   <h2 data-enter="side" style="--i:0">SÉ CÓMO SE ELIGE A UN CANDIDATO. Y ESTOY <span class="papel vino vaivén">DE TU LADO.</span></h2>
   <a class="boton grande burdeos" data-enter="up" style="--i:2" href="conoceme.html">Conocé mi historia</a>
 </div></section>
-<section class="confianza bloque ola" id="confianza"><div class="wrap centro">
+<section class="confianza bloque ola borde-recto" id="confianza"><div class="wrap centro">
   <h2 data-enter="side" style="--i:0">¿POR QUÉ CONFIAR EN MÍ <br> PARA TU BÚSQUEDA LABORAL?</h2>
   <div class="motivos"><div class="giro" data-enter="photo" style="--i:0"><button class="tarjeta-giro" type="button" aria-expanded="false" aria-controls="motivo-0" aria-label="+3 AÑOS EN RECURSOS HUMANOS."><span class="cara"><img class="art icono-confianza" width="120" height="120" alt="" src="assets/recortes/calendario.svg"><span>+3 AÑOS EN RECURSOS HUMANOS.</span></span><span class="dorso" id="motivo-0">Como reclutadora busco perfiles en LinkedIn y entrevisto candidatos. Sé qué busca una empresa y qué te hace avanzar en un proceso.</span></button></div><div class="giro" data-enter="photo" style="--i:1"><button class="tarjeta-giro" type="button" aria-expanded="false" aria-controls="motivo-1" aria-label="BÚSQUEDA CON ESTRATEGIA."><span class="cara"><img class="art icono-confianza" width="120" height="120" alt="" src="assets/recortes/clic.svg"><span>BÚSQUEDA CON ESTRATEGIA.</span></span><span class="dorso" id="motivo-1">Primero vemos qué pide el mercado para el puesto que buscás. Después encontramos dónde se traba tu búsqueda y qué cambiar para que avance.</span></button></div><div class="giro" data-enter="photo" style="--i:2"><button class="tarjeta-giro" type="button" aria-expanded="false" aria-controls="motivo-2" aria-label="+20.000 SEGUIDORES."><span class="cara"><img class="art icono-confianza" width="120" height="120" alt="" src="assets/recortes/telefono.svg"><span>+20.000 SEGUIDORES.</span></span><span class="dorso" id="motivo-2">Todos los días publico sobre búsqueda laboral: CV, LinkedIn, entrevistas y novedades del mercado.</span></button></div><div class="giro" data-enter="photo" style="--i:3"><button class="tarjeta-giro" type="button" aria-expanded="false" aria-controls="motivo-3" aria-label="PARA PROFESIONALES CON EXPERIENCIA."><span class="cara"><img class="art icono-confianza" width="120" height="120" alt="" src="assets/recortes/cartera.svg"><span>PARA PROFESIONALES CON EXPERIENCIA.</span></span><span class="dorso" id="motivo-3">Si querés cambiar de trabajo, crecer o volver al mercado, identificás todo lo que tenés para aportar y aprendés a mostrarlo para que la empresa te elija.</span></button></div></div>
 </div></section>
 <section class="servicios-inicio bloque" id="servicios">
   <div class="wrap centro">
-    <h2 data-enter="side" style="--i:0">SERVICIOS DISEÑADOS <br><span class="papel petroleo estrategia vaivén"><span class="script con">CON</span> ESTRATEGIA</span></h2>
+    <h2 data-enter="side" style="--i:0">SERVICIOS DISEÑADOS <br><span class="con-estrategia"><span class="sello-con script">con</span><span class="papel vino estrategia">ESTRATEGIA</span></span></h2>
     <p class="bajada" data-enter="up" style="--i:1">CV profesional y programa integral: todo lo que necesitás para tu búsqueda laboral.</p>
     <a class="boton burdeos" data-enter="up" style="--i:2" href="servicios.html">Explorar servicios</a>
   </div>
@@ -185,7 +185,7 @@ pagina("index", String.raw`<!doctype html>
     </article></div>
   </div>
 </section>
-<section class="testimonios bloque ola" id="resenas"><div class="wrap centro">
+<section class="testimonios bloque ola borde-diagonal" id="resenas"><div class="wrap centro">
   <h2 data-enter="side" style="--i:0">LO QUE DICEN QUIENES <br><span class="papel vino ligero">YA TRABAJARON CONMIGO</span></h2>
   <p class="bajada" data-enter="up" style="--i:1">Mirá cómo otras personas con experiencia mejoraron su CV y su búsqueda laboral.</p>
   <div class="resenas">
@@ -289,9 +289,9 @@ pagina("conoceme", String.raw`<!doctype html>
     </div>
   </div>
 </section>
-<section class="historia bloque ola" id="historia">
+<section class="historia bloque ola borde-recto" id="historia">
   <div class="wrap">
-    <h2 class="centro" data-enter="side" style="--i:0"><span class="titulo-historia script">Mi historia<svg viewBox="0 0 322 26" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"><path pathLength="1" d="M6 17C100 2 209 0 315 12M120 22Q206 12 265 19"/></svg></span></h2>
+    <h2 class="centro titulo-doble" data-enter="side" style="--i:0"><span class="antetitulo">MI HISTORIA</span><span class="papel oro vaivén">NO LLEGUÉ POR CASUALIDAD.</span><span class="papel naranja ligero script">Llegué con estrategia.</span></h2>
     <ol class="recorrido" role="list">
       <li data-enter="photo" style="--i:0"><img class="art figura-paso" data-enter="pop" style="--i:0" width="120" height="120" alt="" src="assets/recortes/libros-b.svg"><p>Me gradué como Técnica Superior en Administración de Recursos Humanos.</p></li>
       <li data-enter="photo" style="--i:1"><img class="art figura-paso" data-enter="pop" style="--i:1" width="120" height="120" alt="" src="assets/recortes/charla-b.svg"><p>Empecé a trabajar en el área y conocí el otro lado de una entrevista.</p></li>
@@ -308,7 +308,7 @@ pagina("conoceme", String.raw`<!doctype html>
   <div class="areas"><div class="area" data-enter="photo" style="--i:0"><div class="area-imagen"><img class="art " data-enter="pop" style="--i:0" width="120" height="120" alt="" src="assets/recortes/clic.svg"></div><div class="area-ficha"><h3>OBJETIVO LABORAL</h3><p>Saber dónde querés seguir desarrollándote es el primer paso.</p></div></div><div class="area" data-enter="photo" style="--i:1"><div class="area-imagen"><img class="art " data-enter="pop" style="--i:1" width="120" height="120" alt="" src="assets/recortes/ojo.svg"></div><div class="area-ficha"><h3>MERCADO LABORAL</h3><p>Saber qué piden las empresas te ayuda a destacarte.</p></div></div><div class="area" data-enter="photo" style="--i:2"><div class="area-imagen"><img class="art " data-enter="pop" style="--i:2" width="120" height="120" alt="" src="assets/recortes/cv.svg"></div><div class="area-ficha"><h3>CURRÍCULUM</h3><p>Adaptar tu CV al idioma del mercado te abre puertas.</p></div></div><div class="area" data-enter="photo" style="--i:3"><div class="area-imagen"><img class="art " data-enter="pop" style="--i:3" width="120" height="120" alt="" src="assets/recortes/linkedin.svg"></div><div class="area-ficha"><h3>LINKEDIN</h3><p>Optimizar tu perfil en la red profesional por excelencia te acerca a los reclutadores.</p></div></div><div class="area" data-enter="photo" style="--i:4"><div class="area-imagen"><img class="art " data-enter="pop" style="--i:4" width="120" height="120" alt="" src="assets/recortes/charla.svg"></div><div class="area-ficha"><h3>ENTREVISTAS</h3><p>Comunicar tu trayectoria y hacia dónde querés ir es la clave.</p></div></div></div>
   <p class="cierre-chico" data-enter="up" style="--i:2">No se trata de postularte a todo. Se trata de buscar CON ESTRATEGIA.</p>
 </div></section>
-<section class="valores bloque ola"><div class="wrap centro">
+<section class="valores bloque ola borde-rasgado"><div class="wrap centro">
   <h2 data-enter="side" style="--i:0"><span class="papel naranja vaivén">MI FORMA DE TRABAJAR</span></h2>
   <div class="grupo-iconos cuatro"><div data-enter="photo" style="--i:0"><img class="art " data-enter="pop" style="--i:0" width="120" height="120" alt="" src="assets/recortes/cafe.svg"><p>Acompañar <b>CON ESTRATEGIA.</b></p></div><div data-enter="photo" style="--i:1"><img class="art " data-enter="pop" style="--i:1" width="120" height="120" alt="" src="assets/recortes/libros.svg"><p>Aprender siempre.</p></div><div data-enter="photo" style="--i:2"><img class="art " data-enter="pop" style="--i:2" width="120" height="120" alt="" src="assets/recortes/charla.svg"><p>Escuchar antes de proponer.</p></div><div data-enter="photo" style="--i:3"><img class="art " data-enter="pop" style="--i:3" width="120" height="120" alt="" src="assets/recortes/anteojos.svg"><p>Sacar la mejor versión de cada perfil.</p></div></div>
 </div></section>
@@ -352,13 +352,12 @@ pagina("servicios", String.raw`<!doctype html>
 
 <section class="servicios-portada bloque rayas"><div class="wrap centro">
   <div class="letrero">
-  <h1 data-enter="side" style="--i:0"><span class="papel vino vaivén">BUSCÁ TRABAJO <span class="script">CON ESTRATEGIA</span></span> <br><span class="papel naranja ligero">Y CONSEGUÍ MÁS ENTREVISTAS</span></h1>
-  <img class="art mouse-serv" data-enter="pop" style="--i:4" width="120" height="120" alt="" src="assets/recortes/clic.svg">
+  <h1 data-enter="side" style="--i:0"><span class="papel vino vaivén">BUSCÁ TRABAJO <span class="script">CON ESTRATEGIA</span><img class="art brillo-serv" data-enter="pop" style="--i:3" width="120" height="120" alt="" src="assets/recortes/brillo.svg"></span> <br><span class="papel naranja ligero">Y CONSEGUÍ MÁS ENTREVISTAS<img class="art mouse-serv" data-enter="pop" style="--i:4" width="120" height="120" alt="" src="assets/recortes/clic.svg"></span></h1>
   </div>
   <p class="bajada" data-enter="up" style="--i:1">Servicios pensados para profesionales con experiencia que quieren dar el próximo paso en su carrera.</p>
   <a class="boton grande" data-enter="up" style="--i:2" href="#catalogo">Elegí tu servicio</a>
 </div></section>
-<section class="categorias bloque ola" id="objetivos"><div class="wrap centro"><div class="grupo-iconos "><div data-enter="photo" style="--i:0"><img class="art " data-enter="pop" style="--i:0" width="120" height="120" alt="" src="assets/recortes/cartera-b.svg"><h3>CAMBIAR DE TRABAJO</h3><p>Encontrá un lugar donde valoren lo que aportás.</p></div><div data-enter="photo" style="--i:1"><img class="art " data-enter="pop" style="--i:1" width="120" height="120" alt="" src="assets/recortes/libros-b.svg"><h3>CRECER EN TU CARRERA</h3><p>Postulate a puestos con más responsabilidad.</p></div><div data-enter="photo" style="--i:2"><img class="art " data-enter="pop" style="--i:2" width="120" height="120" alt="" src="assets/recortes/telefono-b.svg"><h3>VOLVER AL MERCADO</h3><p>Mostrá que tu experiencia sigue vigente.</p></div></div></div></section>
+<section class="categorias bloque ola borde-recto" id="objetivos"><div class="wrap centro"><div class="grupo-iconos "><div data-enter="photo" style="--i:0"><img class="art " data-enter="pop" style="--i:0" width="120" height="120" alt="" src="assets/recortes/cartera-b.svg"><h3>CAMBIAR DE TRABAJO</h3><p>Encontrá un lugar donde valoren lo que aportás.</p></div><div data-enter="photo" style="--i:1"><img class="art " data-enter="pop" style="--i:1" width="120" height="120" alt="" src="assets/recortes/libros-b.svg"><h3>CRECER EN TU CARRERA</h3><p>Postulate a puestos con más responsabilidad.</p></div><div data-enter="photo" style="--i:2"><img class="art " data-enter="pop" style="--i:2" width="120" height="120" alt="" src="assets/recortes/telefono-b.svg"><h3>VOLVER AL MERCADO</h3><p>Mostrá que tu experiencia sigue vigente.</p></div></div></div></section>
 <section id="catalogo" class="catalogo"><div class="wrap centro opciones">
     <article data-enter="photo" style="--i:0">
       <div class="ilustra-servicio"><div class="clases"><div class="pantalla primera" data-enter="photo" style="--i:1"><div class="marco-video"><i></i><i></i><i></i></div>
@@ -443,7 +442,7 @@ pagina("programa-integral", String.raw`<!doctype html>
   </div>
   <p class="bajada" data-enter="up" style="--i:2">Si alguna de estas situaciones te resultó familiar, llegaste al lugar indicado. No vas a encontrar fórmulas mágicas. Vas a entender cómo elige una empresa y a mostrar tu experiencia para que te llamen.</p>
 </div></section>
-<section class="resultados bloque ola" id="resultados"><div class="wrap">
+<section class="resultados bloque ola borde-recto" id="resultados"><div class="wrap">
   <h2 class="centro" data-enter="side" style="--i:0">LO QUE VAS A LOGRAR <br><span class="papel oro ligero">EN ESTE PROGRAMA</span></h2>
   <p class="centro bajada" data-enter="up" style="--i:1">Al terminar, vas a encarar tu búsqueda de una forma completamente distinta.</p>
   <ul class="lista"><li data-enter="up" style="--i:0"><img class="art punto" width="120" height="120" alt="" src="assets/recortes/estrella-b.svg"><span>Definir con claridad qué puesto buscás y por qué.</span></li><li data-enter="up" style="--i:1"><img class="art punto" width="120" height="120" alt="" src="assets/recortes/estrella-b.svg"><span>Entender qué piden las empresas para ese rol.</span></li><li data-enter="up" style="--i:2"><img class="art punto" width="120" height="120" alt="" src="assets/recortes/estrella-b.svg"><span>Tener un CV que hable el idioma del mercado.</span></li><li data-enter="up" style="--i:3"><img class="art punto" width="120" height="120" alt="" src="assets/recortes/estrella-b.svg"><span>Usar LinkedIn para que los reclutadores te encuentren.</span></li><li data-enter="up" style="--i:4"><img class="art punto" width="120" height="120" alt="" src="assets/recortes/estrella-b.svg"><span>Contar tu trayectoria con seguridad en cada entrevista.</span></li></ul>
@@ -467,7 +466,7 @@ pagina("programa-integral", String.raw`<!doctype html>
       
       <div class="preguntas"><details data-enter="up" style="--i:1"><summary>¿Cuándo puedo empezar?</summary><p>Cuando quieras. Escribime por WhatsApp y coordinamos la primera sesión.</p></details><details data-enter="up" style="--i:2"><summary>¿Cuántas sesiones 1 a 1 tiene el programa?</summary><p>Cinco, repartidas en los tres meses. Son online, solo vos y yo.</p></details><details data-enter="up" style="--i:3"><summary>¿El programa es personalizado?</summary><p>Totalmente. Trabajamos sobre tu experiencia, tu objetivo y avisos reales, y te acompaño en cada paso del proceso.</p></details></div>
     </div></section>
-<section class="cierre bloque ola rayas"><div class="wrap centro">
+<section class="cierre bloque ola borde-rasgado rayas"><div class="wrap centro">
   <h2 data-enter="side" style="--i:0">TU PRÓXIMO TRABAJO EMPIEZA <br><span class="papel vino vaivén">CON UNA CONVERSACIÓN</span></h2>
   
   <a class="boton grande burdeos" data-enter="up" style="--i:2" href="https://wa.me/5491173597166" target="_blank" rel="noopener noreferrer">Inscribite ahora</a>
@@ -524,14 +523,14 @@ pagina("cv-profesional", String.raw`<!doctype html>
       
     </div></div>
 </div></section>
-<section class="desafio bloque ola"><div class="wrap centro">
+<section class="desafio bloque ola borde-diagonal"><div class="wrap centro">
   <h2 data-enter="side" style="--i:0"><span class="papel naranja vaivén">¿CON AÑOS DE EXPERIENCIA,</span> <br><span class="papel vino ">PERO UN CV QUE NO LA REFLEJA?</span></h2>
   <div class="situaciones">
     <div data-enter="photo" style="--i:0"><img class="art " data-enter="pop" style="--i:0" width="120" height="120" alt="" src="assets/recortes/compu.svg"><p>No sabés si tu currículum pasa los filtros automáticos.</p></div><div data-enter="photo" style="--i:1"><img class="art " data-enter="pop" style="--i:1" width="120" height="120" alt="" src="assets/recortes/calendario.svg"><p>Hace tiempo que no lo actualizás y no sabés qué cambiar.</p></div><div data-enter="photo" style="--i:2"><img class="art " data-enter="pop" style="--i:2" width="120" height="120" alt="" src="assets/recortes/cv.svg"><p>Querés dejar de adivinar y presentarte <b>CON ESTRATEGIA.</b></p></div>
   </div>
   <p class="bajada" data-enter="up" style="--i:2">Si te reconociste en alguna de estas situaciones, este servicio es para vos. No es una plantilla más. Es tu historia, contada para que se note.</p>
 </div></section>
-<section class="resultados bloque ola" id="resultados"><div class="wrap">
+<section class="resultados bloque ola borde-recto" id="resultados"><div class="wrap">
   <h2 class="centro" data-enter="side" style="--i:0">LO QUE VAS A TENER <span class="papel oro ligero">EN 48 HORAS</span></h2>
   <p class="centro bajada" data-enter="up" style="--i:1">Listo para postularte desde el primer día.</p>
   <ul class="lista"><li data-enter="up" style="--i:0"><img class="art punto" width="120" height="120" alt="" src="assets/recortes/ojo-b.svg"><span>Un análisis completo de tu perfil profesional.</span></li><li data-enter="up" style="--i:1"><img class="art punto" width="120" height="120" alt="" src="assets/recortes/cv-b.svg"><span>Una redacción estratégica, con tus logros en primer plano.</span></li><li data-enter="up" style="--i:2"><img class="art punto" width="120" height="120" alt="" src="assets/recortes/compu-b.svg"><span>Un formato optimizado para los sistemas de filtrado (ATS).</span></li><li data-enter="up" style="--i:3"><img class="art punto" width="120" height="120" alt="" src="assets/recortes/correo-b.svg"><span>Tu archivo en PDF y en versión editable.</span></li></ul>

@@ -1,4 +1,5 @@
 @font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+@font-face{font-family:Sofia;src:url(fonts/sofia.woff2) format("woff2");font-weight:400;font-display:block}
 @font-face{font-family:Courgette;src:url(fonts/courgette.woff2) format("woff2");font-style:normal;font-weight:400;font-display:swap}
 :root{
   --vino:#972642;--naranja:#FF794A;--oro:#FBA81A;--petroleo:#015E65;--crema:#F9D9C0;--papel:#FBF3E8;--claro:#FFF7EE;--rosa:#FFC4A6;--suave:#FDDC92;
@@ -718,8 +719,6 @@ section:nth-of-type(even) .boton:before{clip-path:var(--etiqueta2)}
 .lista li:before{mask:none;background:url(recortes/estrella-b.svg) center / contain no-repeat;width:1.35em;height:1.35em;top:.02em}
 /* Inicio: stickers alrededor de la foto */
 .bio .retrato{isolation:isolate}
-.sello-logo{position:absolute;z-index:3;top:-2%;left:-7%;width:31%;aspect-ratio:1;border-radius:50%;background:var(--vino);box-shadow:0 0 0 .5rem var(--claro);display:grid;place-items:center;rotate:-6deg}
-.sello-logo img{width:62%}
 .retrato .estrella-bio{width:30%;left:-11%;bottom:-4%;rotate:-14deg}
 .retrato .brillo-bio{width:19%;right:-6%;bottom:14%;rotate:8deg}
 /* Inicio: "Servicios diseñados con estrategia" */
@@ -742,8 +741,7 @@ section:nth-of-type(even) .boton:before{clip-path:var(--etiqueta2)}
 .titulo-doble .oro{font-size:clamp(2rem,4.2vw,3.85rem);padding:.12em .5em .14em}
 .titulo-doble .script{font-size:clamp(2.6rem,5.4vw,5rem);line-height:1.12;padding:.02em .55em .14em;margin-top:-.12em}
 @media(max-width:48rem){
-  .sello-logo{left:-3%}
-  .retrato .estrella-bio{left:-5%}
+    .retrato .estrella-bio{left:-5%}
   .retrato .brillo-bio{right:-2%}
   .servicios-portada .mouse-serv{right:-.6em;top:auto;bottom:-.62em;width:1.25em}
   .servicios-portada .brillo-serv{left:-.6em}
@@ -757,3 +755,13 @@ section:nth-of-type(even) .boton:before{clip-path:var(--etiqueta2)}
 .caja-red{fill:var(--rosa)}
 .glifo{fill:var(--vino);color:var(--vino)}
 .redes a:hover .fondo-red,.redes a:focus-visible .fondo-red{fill:var(--oro)}
+/* Logo de texto "sol ★ orellana" (estilo del logo de Pao) */
+.logo-letra{font-family:Sofia,var(--mano);font-weight:400;letter-spacing:-.01em;-webkit-text-stroke:.05em currentColor;paint-order:stroke fill;text-transform:lowercase}
+.estrellita{display:inline-block;width:.42em;height:.42em;fill:currentColor;vertical-align:.62em;margin:0 .04em 0 .06em;rotate:12deg}
+.top .marca.logo-letra{font-size:clamp(1.8rem,2.45vw,2.35rem);line-height:1;display:inline-flex;align-items:baseline;color:var(--rosa)}
+.logo-pie{display:inline-grid;font-size:clamp(3.2rem,4.4vw,4.1rem);line-height:.98;color:var(--rosa);white-space:nowrap}
+.logo-pie span:last-child{margin-left:.62em;margin-top:-.08em}
+.logo-pie .estrellita{width:.34em;height:.34em;vertical-align:.5em;margin-left:.06em}
+@media(max-width:48rem){.top .marca.logo-letra{font-size:1.72rem}.logo-pie{font-size:3rem}}
+.bio h2.titulo-logo{font-size:clamp(3.3rem,5.4vw,5.4rem);line-height:1.1;margin-bottom:.9rem;color:var(--vino);font-weight:400;letter-spacing:-.01em}
+.bio h2.titulo-logo .estrellita{width:.28em;height:.28em;vertical-align:.42em;margin:0 .03em 0 .02em}

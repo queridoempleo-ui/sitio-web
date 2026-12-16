@@ -16,14 +16,13 @@ function publicar(ruta, contenido) {
 for (const [ruta, svg] of Object.entries(ilustraciones)) publicar("assets/" + ruta, svg);
 for (const [nombre, archivo] of Object.entries(fuentes)) publicar("assets/fonts/" + nombre, archivo);
 copyFileSync("estilo.css", "dist/assets/estilo.css");
-copyFileSync("assets/logo-so-blanco.png", "dist/assets/logo-so-blanco.png");
 
 // Pie común
 const pie = String.raw`<footer class="pie" id="pie">
   <div class="wrap">
     <div class="columnas">
       <div class="presentacion-pie">
-        <a class="nombre" href="index.html" aria-label="Sol Orellana"><span class="firma firma-a"><span>Sol</span> <span>Orellana</span></span></a>
+        <a class="nombre" href="index.html" aria-label="Sol Orellana"><span class="logo-pie logo-letra" aria-hidden="true"><span>sol<svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.6 8.6 22.2 9 16.3 13.7 18.4 21 12 16.8 5.6 21 7.7 13.7 1.8 9 9.4 8.6Z"/></svg></span><span>orellana</span></span></a>
         <p>Coach laboral para profesionales con experiencia.</p>
         <h2>CONECTÁ CONMIGO</h2><div class="redes"><a href="https://www.linkedin.com/in/solabrilorellana-reclutamiento-y-selecci%C3%B3n/" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener noreferrer"><svg class="sticker-red" viewBox="0 0 60 58" aria-hidden="true"><path class="fondo-red" d="M5 6.5 51.5 2.5 57.5 40 47 55 3.5 53.2Z"/><rect class="caja-red" x="13.5" y="12.5" width="32" height="32" rx="8.5"/><g class="glifo" transform="translate(14.6 13.4) scale(.63)"><circle cx="14.5" cy="14" r="3.25"/><path d="M11.6 19h5.8v17h-5.8zm9.1 0H26v2.4Q28.2 18 31.5 18.5 37 18.5 37 26v10h-5.6v-9q0-3.6-2.4-3.6-2.8 0-2.8 4V36h-5.5Z"/></g></svg></a><a href="https://www.instagram.com/queridoempleo/" aria-label="Instagram (@queridoempleo)" title="Instagram (@queridoempleo)" target="_blank" rel="noopener noreferrer"><svg class="sticker-red" viewBox="0 0 60 58" aria-hidden="true"><path class="fondo-red" d="M5 6.5 51.5 2.5 57.5 40 47 55 3.5 53.2Z"/><rect class="caja-red" x="13.5" y="12.5" width="32" height="32" rx="8.5"/><g class="glifo" transform="translate(17.6 16.6) scale(.5)"><path d="M17 6 32 5Q43 5 43 17V31Q43 42 32 43L16 42Q5 42 5 31V17Q5 6 17 6Z" fill="none" stroke="currentColor" stroke-width="4.9"/><circle cx="24" cy="24" r="9.1" fill="none" stroke="currentColor" stroke-width="4.5"/><circle cx="35" cy="12.9" r="2.95"/></g></svg></a><a href="https://wa.me/5491173597166" aria-label="WhatsApp (+54 9 11 7359 7166)" title="WhatsApp (+54 9 11 7359 7166)" target="_blank" rel="noopener noreferrer"><svg class="sticker-red" viewBox="0 0 60 58" aria-hidden="true"><path class="fondo-red" d="M5 6.5 51.5 2.5 57.5 40 47 55 3.5 53.2Z"/><rect class="caja-red" x="13.5" y="12.5" width="32" height="32" rx="8.5"/><g class="glifo" transform="translate(16.9 16.2) scale(.54)"><path fill="none" stroke="currentColor" stroke-width="4.8" stroke-linejoin="round" d="M8 33C1 22 8 5 24 5A18.9 18.9 0 1 1 16 41L5 44Z"/><path d="M16 14Q18 12 20 14L22.1 19Q22.7 20.2 21 22l-1 1.3q1.6 4.1 6.8 6.1l2.8-3.3q1-1 2.3-.2l4 2.3Q37.5 29 36 32q-2.4 5-9.1 2.6Q18 31.4 14.7 23 12 17 16 14Z"/></g></svg></a></div>
       </div>
@@ -77,7 +76,7 @@ pagina("index", String.raw`<!doctype html>
 <body id="arriba" class="pag-index">
 <header class="top">
     <div class="wrap barra">
-      <a class="marca script" href="index.html">Sol Orellana</a>
+      <a class="marca logo-letra" href="index.html" aria-label="Sol Orellana, inicio"><span aria-hidden="true">sol</span><svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.6 8.6 22.2 9 16.3 13.7 18.4 21 12 16.8 5.6 21 7.7 13.7 1.8 9 9.4 8.6Z"/></svg><span aria-hidden="true">orellana</span></a>
       <nav aria-label="Menú principal" class="navegacion"><a href="index.html" aria-current="page">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
       <details class="movil"><summary aria-label="Menú"><span></span></summary>
         <nav aria-label="Menú principal para celular"><a href="index.html" aria-current="page">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
@@ -123,12 +122,11 @@ pagina("index", String.raw`<!doctype html>
     <div class="imagen-sol"><div class="muestra-foto"><svg class="camara" viewBox="0 0 90 72" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <path d="M13 16h14l5-9h25l6 9h13c6 0 9 3 9 9v31q0 9-9 9H14q-9 0-9-9V25q0-9 8-9Z"/><circle cx="45" cy="39" r="16"/><path d="M36 38q1-6 7-7m26-6h5M14 10h6"/></svg><span>Foto de Sol</span></div></div>
     </div>
-    <span class="sello-logo" data-enter="pop" style="--i:3"><img width="600" height="600" alt="" src="assets/logo-so-blanco.png"></span>
     <img class="art estrella-bio" data-enter="pop" style="--i:4" width="120" height="120" alt="" src="assets/recortes/estrella-naranja.svg">
     <img class="art brillo-bio" data-enter="pop" style="--i:5" width="120" height="120" alt="" src="assets/recortes/brillo.svg">
     </div>
     <div class="bio-texto">
-      <h2 class="script" data-enter="side" style="--i:0">Sol Orellana</h2>
+      <h2 class="logo-letra titulo-logo" data-enter="side" style="--i:0" aria-label="Sol Orellana"><span aria-hidden="true">sol</span><svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.6 8.6 22.2 9 16.3 13.7 18.4 21 12 16.8 5.6 21 7.7 13.7 1.8 9 9.4 8.6Z"/></svg><span aria-hidden="true">orellana</span></h2>
       <h3 data-enter="up" style="--i:1">COACH LABORAL PARA PROFESIONALES CON EXPERIENCIA</h3>
       <p data-enter="up" style="--i:2">Trabajo como reclutadora IT: leo CV, busco perfiles en LinkedIn y entrevisto candidatos. Por eso sé qué hace que alguien avance en un proceso y qué lo deja afuera. Pongo esa mirada al servicio de tu búsqueda laboral, para que consigas el trabajo que querés.</p>
     </div>
@@ -255,7 +253,7 @@ pagina("conoceme", String.raw`<!doctype html>
 <body id="arriba" class="pag-conoceme">
 <header class="top">
     <div class="wrap barra">
-      <a class="marca script" href="index.html">Sol Orellana</a>
+      <a class="marca logo-letra" href="index.html" aria-label="Sol Orellana, inicio"><span aria-hidden="true">sol</span><svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.6 8.6 22.2 9 16.3 13.7 18.4 21 12 16.8 5.6 21 7.7 13.7 1.8 9 9.4 8.6Z"/></svg><span aria-hidden="true">orellana</span></a>
       <nav aria-label="Menú principal" class="navegacion"><a href="index.html">Inicio</a><a href="conoceme.html" aria-current="page">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
       <details class="movil"><summary aria-label="Menú"><span></span></summary>
         <nav aria-label="Menú principal para celular"><a href="index.html">Inicio</a><a href="conoceme.html" aria-current="page">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
@@ -341,7 +339,7 @@ pagina("servicios", String.raw`<!doctype html>
 <body id="arriba" class="pag-servicios">
 <header class="top">
     <div class="wrap barra">
-      <a class="marca script" href="index.html">Sol Orellana</a>
+      <a class="marca logo-letra" href="index.html" aria-label="Sol Orellana, inicio"><span aria-hidden="true">sol</span><svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.6 8.6 22.2 9 16.3 13.7 18.4 21 12 16.8 5.6 21 7.7 13.7 1.8 9 9.4 8.6Z"/></svg><span aria-hidden="true">orellana</span></a>
       <nav aria-label="Menú principal" class="navegacion"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html" aria-current="page">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
       <details class="movil"><summary aria-label="Menú"><span></span></summary>
         <nav aria-label="Menú principal para celular"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html" aria-current="page">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
@@ -416,7 +414,7 @@ pagina("programa-integral", String.raw`<!doctype html>
 <body id="arriba" class="pag-programa-integral">
 <header class="top">
     <div class="wrap barra">
-      <a class="marca script" href="index.html">Sol Orellana</a>
+      <a class="marca logo-letra" href="index.html" aria-label="Sol Orellana, inicio"><span aria-hidden="true">sol</span><svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.6 8.6 22.2 9 16.3 13.7 18.4 21 12 16.8 5.6 21 7.7 13.7 1.8 9 9.4 8.6Z"/></svg><span aria-hidden="true">orellana</span></a>
       <nav aria-label="Menú principal" class="navegacion"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html" aria-current="location">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
       <details class="movil"><summary aria-label="Menú"><span></span></summary>
         <nav aria-label="Menú principal para celular"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html" aria-current="location">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
@@ -501,7 +499,7 @@ pagina("cv-profesional", String.raw`<!doctype html>
 <body id="arriba" class="pag-cv-profesional">
 <header class="top">
     <div class="wrap barra">
-      <a class="marca script" href="index.html">Sol Orellana</a>
+      <a class="marca logo-letra" href="index.html" aria-label="Sol Orellana, inicio"><span aria-hidden="true">sol</span><svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.6 8.6 22.2 9 16.3 13.7 18.4 21 12 16.8 5.6 21 7.7 13.7 1.8 9 9.4 8.6Z"/></svg><span aria-hidden="true">orellana</span></a>
       <nav aria-label="Menú principal" class="navegacion"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html" aria-current="location">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
       <details class="movil"><summary aria-label="Menú"><span></span></summary>
         <nav aria-label="Menú principal para celular"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html" aria-current="location">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
@@ -576,7 +574,7 @@ pagina("blog", String.raw`<!doctype html>
 <body id="arriba" class="pag-blog">
 <header class="top">
     <div class="wrap barra">
-      <a class="marca script" href="index.html">Sol Orellana</a>
+      <a class="marca logo-letra" href="index.html" aria-label="Sol Orellana, inicio"><span aria-hidden="true">sol</span><svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.6 8.6 22.2 9 16.3 13.7 18.4 21 12 16.8 5.6 21 7.7 13.7 1.8 9 9.4 8.6Z"/></svg><span aria-hidden="true">orellana</span></a>
       <nav aria-label="Menú principal" class="navegacion"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html" aria-current="page">Blog</a><a href="contacto.html">Contacto</a></nav>
       <details class="movil"><summary aria-label="Menú"><span></span></summary>
         <nav aria-label="Menú principal para celular"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html" aria-current="page">Blog</a><a href="contacto.html">Contacto</a></nav>
@@ -628,7 +626,7 @@ pagina("hola-soy-sol", String.raw`<!doctype html>
 <body id="arriba" class="pag-hola-soy-sol">
 <header class="top">
     <div class="wrap barra">
-      <a class="marca script" href="index.html">Sol Orellana</a>
+      <a class="marca logo-letra" href="index.html" aria-label="Sol Orellana, inicio"><span aria-hidden="true">sol</span><svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.6 8.6 22.2 9 16.3 13.7 18.4 21 12 16.8 5.6 21 7.7 13.7 1.8 9 9.4 8.6Z"/></svg><span aria-hidden="true">orellana</span></a>
       <nav aria-label="Menú principal" class="navegacion"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html" aria-current="location">Blog</a><a href="contacto.html">Contacto</a></nav>
       <details class="movil"><summary aria-label="Menú"><span></span></summary>
         <nav aria-label="Menú principal para celular"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html" aria-current="location">Blog</a><a href="contacto.html">Contacto</a></nav>
@@ -687,7 +685,7 @@ pagina("contacto", String.raw`<!doctype html>
 <body id="arriba" class="pag-contacto">
 <header class="top">
     <div class="wrap barra">
-      <a class="marca script" href="index.html">Sol Orellana</a>
+      <a class="marca logo-letra" href="index.html" aria-label="Sol Orellana, inicio"><span aria-hidden="true">sol</span><svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.6 8.6 22.2 9 16.3 13.7 18.4 21 12 16.8 5.6 21 7.7 13.7 1.8 9 9.4 8.6Z"/></svg><span aria-hidden="true">orellana</span></a>
       <nav aria-label="Menú principal" class="navegacion"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html" aria-current="page">Contacto</a></nav>
       <details class="movil"><summary aria-label="Menú"><span></span></summary>
         <nav aria-label="Menú principal para celular"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html" aria-current="page">Contacto</a></nav>
@@ -741,7 +739,7 @@ pagina("politicas-de-privacidad", String.raw`<!doctype html>
 <body id="arriba" class="pag-politicas-de-privacidad">
 <header class="top">
     <div class="wrap barra">
-      <a class="marca script" href="index.html">Sol Orellana</a>
+      <a class="marca logo-letra" href="index.html" aria-label="Sol Orellana, inicio"><span aria-hidden="true">sol</span><svg class="estrellita" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.6 8.6 22.2 9 16.3 13.7 18.4 21 12 16.8 5.6 21 7.7 13.7 1.8 9 9.4 8.6Z"/></svg><span aria-hidden="true">orellana</span></a>
       <nav aria-label="Menú principal" class="navegacion"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
       <details class="movil"><summary aria-label="Menú"><span></span></summary>
         <nav aria-label="Menú principal para celular"><a href="index.html">Inicio</a><a href="conoceme.html">Conóceme</a><a href="servicios.html">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav>
@@ -812,7 +810,8 @@ publicar("assets/sitio.js", String.raw`(() => {
   const choices = all('[data-firma]');
   function firma(v) {
     if (!['a','b','c'].includes(v)) return;
-    document.querySelector('.pie .firma').className = 'firma firma-' + v;
+    const pieFirma = document.querySelector('.pie .firma');
+    if (pieFirma) pieFirma.className = 'firma firma-' + v;
     choices.forEach(element => element.setAttribute('aria-pressed', String(element.dataset.firma === v)));
   }
   try { firma(localStorage.getItem('sol-firma')); } catch {}

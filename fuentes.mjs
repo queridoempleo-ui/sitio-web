@@ -735,3 +735,103 @@ N+EgXOgXHYpaQdQytUh2bmclzh490OY4LUvL6wJpzZz75duK2mi2LMKX+naYW/H5htbJaM79dI3Ehs7g
 mogEvl8qJ6WZSq8QKVR9oeqniBRd8vEogSYCRYdKoZlCIdBJh6pDodDM58rTxG5GeWnMcjdE7eMeHK7tJYUbuqEFPgEcenRii3T0wpyuQZncn720
 tLj6HI4H85qmHPYrkjTxQndbl6kNBq6THdjIh7jM/fVm3G9NIC+l1oZzQWTbyYJ5zErL0vqRHnCVsg8QpwmPbg/SNlHWUotv4ssVuggAAAA=
 `, "base64");
+
+// Sofia (Google Fonts, OFL), recortada a las letras del logo "sol orellana".
+fuentes["sofia-OFL.txt"] = String.raw`Copyright (c) 2011 by LatinoType Limitada (luciano@latinotype.com), with Reserved Font Name "Sofia".
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+`;
+
+fuentes["sofia.woff2"] = Buffer.from(String.raw`
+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
+`, "base64");

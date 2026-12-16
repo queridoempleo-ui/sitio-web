@@ -785,3 +785,5 @@ section:nth-of-type(even) .boton:before{clip-path:var(--etiqueta2)}
 .servicios-inicio .con-estrategia .estrategia{--bg:var(--vino);color:var(--suave)}
 .servicios-inicio .bajada{color:var(--vino)}
 .servicios-inicio .bajada b{color:var(--petroleo);font-weight:850}
+/* Fotos reales de Sol */
+.imagen-sol img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 22%}

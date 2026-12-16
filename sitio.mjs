@@ -16,6 +16,8 @@ function publicar(ruta, contenido) {
 for (const [ruta, svg] of Object.entries(ilustraciones)) publicar("assets/" + ruta, svg);
 for (const [nombre, archivo] of Object.entries(fuentes)) publicar("assets/fonts/" + nombre, archivo);
 copyFileSync("estilo.css", "dist/assets/estilo.css");
+mkdirSync("dist/assets/fotos", { recursive: true });
+for (const foto of ["sol-portada.jpg", "sol-bio.jpg"]) copyFileSync("assets/fotos/" + foto, "dist/assets/fotos/" + foto);
 
 // Pie común
 const pie = String.raw`<footer class="pie" id="pie">
@@ -98,8 +100,7 @@ pagina("index", String.raw`<!doctype html>
     </div>
     <div class="portada-foto">
       <div class="foto foto-portada" data-enter="photo" style="--i:1" data-foto="inicio">
-    <div class="imagen-sol"><div class="muestra-foto"><svg class="camara" viewBox="0 0 90 72" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <path d="M13 16h14l5-9h25l6 9h13c6 0 9 3 9 9v31q0 9-9 9H14q-9 0-9-9V25q0-9 8-9Z"/><circle cx="45" cy="39" r="16"/><path d="M36 38q1-6 7-7m26-6h5M14 10h6"/></svg><span>Foto de Sol</span></div></div>
+    <div class="imagen-sol"><img src="assets/fotos/sol-portada.jpg" alt="Sol Orellana, coach laboral, sonriendo con camisa a rayas" width="895" height="1120" fetchpriority="high" decoding="async"></div>
     </div>
       <a class="atajo mi-mirada" href="#sol" aria-label="Mi trabajo como coach laboral">
         <img class="art" data-enter="pop" style="--i:2" width="120" height="120" alt="" src="assets/recortes/ojo.svg">
@@ -119,8 +120,7 @@ pagina("index", String.raw`<!doctype html>
 <section class="bio bloque ola borde-recto rayas" id="sol">
   <div class="wrap duo">
     <div class="retrato"><div class="foto " data-enter="photo" style="--i:1" data-foto="sobre-mi">
-    <div class="imagen-sol"><div class="muestra-foto"><svg class="camara" viewBox="0 0 90 72" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <path d="M13 16h14l5-9h25l6 9h13c6 0 9 3 9 9v31q0 9-9 9H14q-9 0-9-9V25q0-9 8-9Z"/><circle cx="45" cy="39" r="16"/><path d="M36 38q1-6 7-7m26-6h5M14 10h6"/></svg><span>Foto de Sol</span></div></div>
+    <div class="imagen-sol"><img src="assets/fotos/sol-bio.jpg" alt="Sol Orellana con camisa naranja, apoyada en una mesa" width="895" height="1120" loading="lazy" decoding="async"></div>
     </div>
     <img class="art estrella-bio" data-enter="pop" style="--i:4" width="120" height="120" alt="" src="assets/recortes/estrella-naranja.svg">
     <img class="art brillo-bio" data-enter="pop" style="--i:5" width="120" height="120" alt="" src="assets/recortes/brillo.svg">

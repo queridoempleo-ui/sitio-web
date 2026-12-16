@@ -765,3 +765,15 @@ section:nth-of-type(even) .boton:before{clip-path:var(--etiqueta2)}
 @media(max-width:48rem){.top .marca.logo-letra{font-size:1.72rem}.logo-pie{font-size:3rem}}
 .bio h2.titulo-logo{font-size:clamp(3.3rem,5.4vw,5.4rem);line-height:1.1;margin-bottom:.9rem;color:var(--vino);font-weight:400;letter-spacing:-.01em}
 .bio h2.titulo-logo .estrellita{width:.28em;height:.28em;vertical-align:.42em;margin:0 .03em 0 .02em}
+/* Inicio: fondo rosa con formas grandes y claras en "Servicios diseñados" */
+.servicios-inicio{background:var(--rosa) url(ilustraciones/fondo-astillas.svg) center / cover no-repeat}
+.servicios-inicio .sello-con:before{background:var(--suave)}
+/* Animación al bajar por la página, como en la web de Pao: cada bloque entra deslizándose desde un costado con un fundido lento */
+@keyframes aparece{from{opacity:0;transform:scale(.965)}}
+@media (prefers-reduced-motion:no-preference){
+  .entra{animation-duration:1.15s;animation-timing-function:cubic-bezier(.2,.65,.25,1);animation-delay:calc(.07s * var(--i,0))}
+  :is([data-enter="side"],[data-enter="up"]).entra{--x:-14vw;--y:0px}
+  section:nth-of-type(even) :is([data-enter="side"],[data-enter="up"]).entra{--x:14vw}
+  [data-enter="photo"].entra{animation-name:aparece}
+  [data-enter="pop"].entra{animation-name:salta;animation-duration:.8s;animation-timing-function:ease-out}
+}
